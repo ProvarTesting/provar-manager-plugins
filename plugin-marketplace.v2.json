@@ -23,7 +23,7 @@
             "Security and permissions: Export as PDF no longer fails with Insufficient Privilege for non-admin users on custom profiles, the Connection Assistant now requires the Manage Systems custom permission, and Default External Access for Generated Page Object and Rule is Private on new installs.",
             "Upgrade note: add the RecordType value to the Metadata Type picklist if it is missing, and update custom or cloned permission sets."
         ],
-        "releaseNotesUrl": "https://provartesting.atlassian.net/wiki/x/AYAI6Q",
+        "releaseNotesUrl": "https://provartesting.atlassian.net/wiki/external/NTZiMWExYjlkMDVmNDFmNmI2N2YwMDBiZDhiNjU2NTk",
         "usageGuideUrl": "https://documentation.provar.com/documentation/provar-quality-hub/provar-test-case-generation-setup-usage-guide/",
         "securityReviewPassed": true
     },
